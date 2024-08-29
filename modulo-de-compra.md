@@ -1,0 +1,2 @@
+* Crear productos
+* Crear compras
